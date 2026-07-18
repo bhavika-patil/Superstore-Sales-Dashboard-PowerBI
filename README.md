@@ -8,10 +8,7 @@ This project focuses on transforming raw Superstore sales data into an interacti
 
 The dashboard helps analyze sales performance, profit trends, customer behavior, product performance, and regional sales through dynamic visualizations and interactive filters.
 ---
-## 🖼️ Dashboard Preview
-### Dashboard
-![Dashboard Screenshot](dashboard.png)
----
+
 ## ✨ Dashboard Features
 
 - 📈 Sales Trend Over Time
